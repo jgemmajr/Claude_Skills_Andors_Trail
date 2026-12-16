@@ -1,0 +1,17 @@
+{
+  "name": "andors-trail-skills",
+  "owner": {
+    "name": "jgemmajr",
+    "url": "https://github.com/jgemmajr"
+  },
+  "metadata": {
+    "description": "Claude Code skills for Andor's Trail content creators."
+  },
+  "plugins": [
+    {
+      "name": "andors-trail",
+      "source": "./",
+      "description": "Proofread Andor's Trail text and audit Tiled maps for spawns touching map change events."
+    }
+  ]
+}

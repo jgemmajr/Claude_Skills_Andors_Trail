@@ -1,0 +1,12 @@
+{
+  "name": "andors-trail",
+  "version": "1.0.0",
+  "description": "Claude Code skills for Andor's Trail content creators: proofreading player-visible text and auditing Tiled maps for spawns that touch map changes.",
+  "author": {
+    "name": "jgemmajr",
+    "url": "https://github.com/jgemmajr"
+  },
+  "repository": "https://github.com/jgemmajr/Claude_Skills_Andors_Trail",
+  "license": "MIT",
+  "keywords": ["andors-trail", "game-modding", "proofreading", "tiled", "maps"]
+}
