@@ -1,6 +1,6 @@
 ---
 name: at-text-proofread
-description: Proofread every piece of player-visible text in an Andor's Trail project (dialog messages and replies, item names and descriptions, monster/NPC names, actor conditions, quest names and quest log entries) for grammar, spelling, punctuation and consistency mistakes, and write a TXT report listing each problem by object ID with a suggested fix. Use this whenever the user asks to proofread, spell-check, grammar-check, copy-edit, review the writing/text/dialog/typos of an Andor's Trail mod, content repo or its JSON files, or wants to re-check only the text that changed since a commit, even if they don't say "proofread".  The dialog attribute descriptors (the bracketed text doesn't need periods or other sentence terminators)
+description: Proofread every piece of player-visible text in an Andor's Trail project (dialog messages and replies, item names and descriptions, monster/NPC names, actor conditions, quest names and quest log entries) for grammar, spelling, punctuation and consistency mistakes, and write a TXT report listing each problem by object ID with a suggested fix. Use this whenever the user asks to proofread, spell-check, grammar-check, copy-edit, review the writing/text/dialog/typos of an Andor's Trail mod, content repo or its JSON files, or wants to re-check only the text that changed since a commit, even if they don't say "proofread".
 ---
 
 # Andor's Trail text proofread
@@ -59,6 +59,7 @@ What to look for:
 - 'alright' should not be used and instead we use 'all right'.
 - Leftover debug or placeholder text that a player could reach ("REMOVE THIS", "test", "TODO").
   Report these first; they're the most embarrassing to ship.
+- The dialog attribute descriptors (the bracketed text doesn't need periods or other sentence terminators)
 
 What is *not* an error — leave it alone:
 - Deliberate character voice: goblins, lizardmen and other creatures with broken grammar, kids
