@@ -7,7 +7,7 @@ Claude uses them automatically when you ask for something they cover. You don't 
 | Skill | What it does | Try asking |
 |---|---|---|
 | `at-text-proofread` | Proofreads all the text a player can see (dialog, replies, items, monsters, actor conditions, quests) for grammar, spelling, punctuation and consistency. Writes a TXT report that lists each problem by object ID with a suggested fix. | "Proofread this mod" · "Check the dialog for typos since the last commit" |
-| `spawn-mapchange-audit` | Scans Tiled `.tmx` maps for monster/NPC spawn areas that touch a map change event (MCE), so a player never arrives on a map straight into a fight. Also tracks approved exceptions. | "Audit the maps for spawns near exits" · "That spawn on map X is fine, add it as an exception" |
+| `at-spawn-mapchange-audit` | Scans Tiled `.tmx` maps for monster/NPC spawn areas that touch a map change event (MCE), so a player never arrives on a map straight into a fight. Also tracks approved exceptions. | "Audit the maps for spawns near exits" · "That spawn on map X is fine, add it as an exception" |
 
 ## Requirements
 

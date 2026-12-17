@@ -1,6 +1,6 @@
 {
   "name": "andors-trail",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Claude Code skills for Andor's Trail content creators: proofreading player-visible text and auditing Tiled maps for spawns that touch map changes.",
   "author": {
     "name": "jgemmajr",

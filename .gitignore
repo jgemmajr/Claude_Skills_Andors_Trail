@@ -3,4 +3,4 @@ __pycache__/
 .DS_Store
 Thumbs.db
 # Real exception lists belong in each content project, not here
-skills/spawn-mapchange-audit/exceptions.json
+skills/at-spawn-mapchange-audit/exceptions.json

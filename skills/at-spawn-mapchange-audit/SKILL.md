@@ -1,5 +1,5 @@
 ---
-name: spawn-mapchange-audit
+name: at-spawn-mapchange-audit
 description: Audit Tiled .tmx maps for monster/NPC spawn areas that touch map change events (MCEs), the design policy that a player must never arrive on a map straight into a fight. Produces an aggregated TXT report of violating maps, what has been fixed since the last commit, and approved exceptions. Use this whenever the user asks to check, audit, scan or list maps for spawns next to / near / touching / overlapping map changes, MCEs, exits, entrances or transitions, wants to re-run the spawn audit, or says a flagged spawn is OK and should be added as an exception, even if they don't use the word "audit".
 ---
 
